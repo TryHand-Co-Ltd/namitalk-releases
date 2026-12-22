@@ -3,24 +3,24 @@
   "product": "NamiTalk",
   "channel": "stable",
   "platform": "windows-x64",
-  "tag": "namitalk-app-v2.11.0",
-  "version": "2.11.0",
-  "generatedAt": "2026-12-11T08:40:13.7436498+00:00",
+  "tag": "namitalk-app-v2.11.1",
+  "version": "2.11.1",
+  "generatedAt": "2026-12-22T03:31:13.7528878+00:00",
   "artifacts": [
     {
       "name": "latest.yml",
       "size": 371,
-      "sha256": "ed82576701f59565758dda249372d71e1363c12d76ef407fcdd26731cce06029"
+      "sha256": "d97b0632bb74ec0f8943025b578f0e94fea94aeb0722ac61eab2804f36e92e8a"
     },
     {
-      "name": "NamiTalk-2.11.0-windows-x64-setup.exe",
-      "size": 92822825,
-      "sha256": "f824b2e31baebb9d4adc4c92429c87bbaf9a25f8958c2a2743cf7304131e3199"
+      "name": "NamiTalk-2.11.1-windows-x64-setup.exe",
+      "size": 92822998,
+      "sha256": "458e869f49e1342faa6ec2e5ee6156d46c281b8cd7bb314cc0b5a9db0618f02e"
     },
     {
-      "name": "NamiTalk-2.11.0-windows-x64-setup.exe.blockmap",
-      "size": 96506,
-      "sha256": "b1d6d471b7fb7fcbba0ad01301f1581208d69b2eca4753610e0c53ec1914af51"
+      "name": "NamiTalk-2.11.1-windows-x64-setup.exe.blockmap",
+      "size": 96533,
+      "sha256": "c03300623f18a8c809db5018d8c8d183e32625916fe3496bbdee3196c3498124"
     }
   ]
 }
